@@ -132,7 +132,7 @@ img{display:block;max-width:100%}button{font:inherit;color:inherit;background:no
 .pill.on{background:var(--bone);color:var(--bg);border-color:var(--bone)}
 .sel{height:40px;border:1px solid var(--line2);background:var(--bg);padding:0 12px;font-size:13px;font-weight:700}
 .bar .cnt{margin-left:auto;color:var(--mute);font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .card{background:var(--bg2);border:1px solid var(--line);display:flex;flex-direction:column;transition:border-color .3s,transform .4s var(--ease)}
 .card:hover{border-color:var(--line2);transform:translateY(-4px)}
 .card .ph{position:relative;aspect-ratio:4/5;overflow:hidden;cursor:pointer}
@@ -294,7 +294,7 @@ img{display:block;max-width:100%}button{font:inherit;color:inherit;background:no
 .wa{position:fixed;right:20px;bottom:24px;z-index:55;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(37,211,102,.6)}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.rv.in{opacity:1;transform:none}
 
-@media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}.goals{grid-template-columns:repeat(3,1fr)}.wall{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.goals{grid-template-columns:repeat(3,1fr)}.wall{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:860px){
  html{scroll-padding-top:180px}
  .hdr-in{grid-template-columns:1fr auto;height:auto;padding:10px 0;gap:10px}
@@ -307,9 +307,9 @@ img{display:block;max-width:100%}button{font:inherit;color:inherit;background:no
  .hero-in{grid-template-columns:1fr;padding:40px 0 40px}
  .held{justify-self:center;width:72%;margin-top:20px}
  .held .tag{left:-14px}.stamp{right:-20px;top:-30px;width:110px;height:110px}
- .goals{grid-template-columns:repeat(2,1fr)}
+ .goals{grid-template-columns:repeat(2,minmax(0,1fr))}
  .bar{top:118px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bar::-webkit-scrollbar{display:none}.bar .pill,.bar .sel{flex:none}.bar .cnt{display:none}
- .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
  .card .bd{padding:10px 10px 12px}.card h4{font-size:14px}.card .pr{font-size:21px}.add{padding:0 10px;height:38px;font-size:11.5px}
  .card .qv{display:none}
  .vitcard{grid-column:span 2;padding:22px}
